@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Mathematics Warrior (MW)",
+  "description": "A comprehensive educational management platform for Mathematics Warrior, featuring teacher and student portals for class scheduling, content management, and student enrollment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
